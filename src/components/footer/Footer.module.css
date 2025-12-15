@@ -1,0 +1,6 @@
+.footer {
+  height: 5vh;
+  background-color: rgb(213, 75, 75);
+  position: fixed;
+  width: 100%;
+}
